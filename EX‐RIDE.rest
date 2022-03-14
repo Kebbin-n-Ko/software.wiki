@@ -3,7 +3,7 @@ Introduction
 
 **EX-RIDE** is an IDE for the **EX-RAIL** Automation component of the `DCC-EX`_ flagship Arduino firmware **DCC++EX**.
 
-.. _DCC-EX: DCC‐EX.rst
+.. _DCC-EX: DCC‐EX
 
 *In other words*, a computer program to configure, monitor, and visually interact with a model railway layout through an external electronic controller that you can build yourself!
 Now for some explanation...
