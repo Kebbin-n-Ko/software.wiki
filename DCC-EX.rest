@@ -1,4 +1,6 @@
 Introduction
 *************
 
-Visit www.dcc-ex.com for the full story!
+Visit the `DCC-EX website <http://www.dcc-ex.com>`_ for the full story!
+
+Join the friendly discussions on their 'Discord server <https://discord.gg/AUxvMZH9VZ>`_ to participate in development, or ask for assistance.
