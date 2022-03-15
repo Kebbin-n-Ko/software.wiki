@@ -1,0 +1,15 @@
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| DCC-EX                       | The global team of volunteers developing open-source software to run DCC model trains on Arduino microcontrollers      |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| DCC++EX                      | Arduino program to setup and control DCC loco decoders in model trains, with an Automation function                    |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| EX-RAIL                      | Customisable automation component of DCC++EX that can run trains and scenic animations by a script                     |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| IDE                          | Integrated Development Environment, or a software programming tool to aid in creating software code                    |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| DCC                          | Digital Command Control: a method of sending electronically encoded data to individual locos on a model railway        |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| Arduino                      | Low-cost micro computers for designing and building cool electronic gadgets and fancy devices                          |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
+| Open source                  | Computer software code that is available for anyone to view and modify, sharing ideas and development effort           |
++------------------------------+------------------------------------------------------------------------------------------------------------------------+
