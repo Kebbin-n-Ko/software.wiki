@@ -1,8 +1,8 @@
-*As this title suggests, this is a guide only, and may be outdated for short times as updates happen to the alpha versions of this software.*
+*As the title suggests, this is a guide only, and may be outdated for short times as updates happen to the alpha versions of this software.*
 
 ## Download / Install
 
-- Available only for Windows currently.
+- Available only for Windows at this time.
 - Download latest version from [here](https://github.com/Kebbin-n-Ko/software/releases).
 - Run the installer.
   - You will likely need to navigate the Windows warnings, and find a [Run Anyway] option.
@@ -60,7 +60,8 @@ Once you have built and tested your Command Station, you can plug it into a PC s
 - Under the 'File' menu, click 'Connect Serial'. This opens the Serial Configuration window.
 - Check the list on the left side, to see that your device is listed.
   - If you have an Arduino clone, you may see it listed as 'USB-SERIAL CH340' or similar.
-- Type the Index # only of the desired connection item in the input box.
+  - You may need to resize the window to view the entire list, and see the input field.
+- Type the Index # only of the desired connection item in the input box. Do not press [Enter].
 - The default values for the remaining settings should suffice, but can be altered if required.
 - Close the Configuration window, and the connection should be made.
   - You can check this firstly by noticing that the 'File' menu item now says 'Disconnect Serial'.
@@ -68,12 +69,12 @@ Once you have built and tested your Command Station, you can plug it into a PC s
 
 ### Serial Monitor window
 
-There is a Serial Monitor window to view data commands being sent and received, and a input function where you can directly type and send commands as well.
+There is a Serial Monitor window to view data commands being sent and received, and an input function where you can directly type and send commands as well.
 
-- Under the 'View' menu, click 'Serial Monitor'
-- In the Serial Monitor 'Options' menu, you can choose to disable the window displaying on top of all others.
+- Under the 'View' menu, click 'Serial Monitor'.
+- In the Serial Monitor 'Options' menu, you can choose to disable the window being displayed on top of all others.
 
 ## Testing and Feedback
 
-For those who choose to test this software, your feedback can help to progress development, and remove the inevitable bugs more quickly.  
+For those who choose to test this software, your feedback can greatly help to progress development, and remove the inevitable bugs more quickly.  
 You can report your experience on the [Discord server](https://discord.gg/AUxvMZH9VZ). Thanks!
