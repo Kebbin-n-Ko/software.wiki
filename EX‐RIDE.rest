@@ -11,6 +11,10 @@ View the `Glossary`_ for some explanation of these terms...
 
 .. _Glossary: Glossary
 
+A basic **User Guide** can be found `here`_, for those who are testing this software.
+
+.. _here: EX‐RIDE-User-Guide
+
 - The EX-RIDE program is in early stages of development, so many desirable features are not yet implemented!
 
 For this reason, separate descriptions of both
